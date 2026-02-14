@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "expense": {
+      "transport": "streamable_http",
+      "url": "https://splendid-gold-dingo.fastmcp.app/mcp"
+    },
+    "tavilyRemote": {
+      "transport": "streamable_http",
+      "url": "https://mcp.tavily.com/mcp/"
+    },
+    "manimServer": {
+      "transport": "stdio",
+      "command": "C:\\Users\\Suresh Beekhani\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "args": [
+        "D:\\manim-mcp-server\\src\\manim_server.py"
+      ],
+      "env": {
+        "MANIM_EXECUTABLE": "C:\\Users\\Suresh Beekhani\\anaconda3\\envs\\manim2\\Scripts\\manim.exe"
+      }
+    }
+  }
+}
